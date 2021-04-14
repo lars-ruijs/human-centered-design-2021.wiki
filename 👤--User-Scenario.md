@@ -1,0 +1,6 @@
+# Marijn Meijles
+Het eindproduct maken we voor Marijn Meijles. Marijn is een ervaren developer en vader van twee kinderen. Marijn zorgt er als developer voor dat alle metadata voor vrijwel alle muziekstreamingdiensten ter wereld kloppen. Marijn reist daarvoor (onder non-covid omstandigheden) regelmatig via de trein van zijn huis in Eindhoven naar zijn werk in Amsterdam. Bij NS vraagt hij daarvoor minimaal een uur van tevoren reizigers assistentie aan via een speciale portal.
+
+Marijn heeft een motorische stoornis en hij heeft daardoor veel moeite met fijne motoriek. Hierdoor gebruikt hij zijn computer anders dan anderen mensen. Zo kan Marijn alleen zijn linkerhand gebruiken om zijn computer te besturen. Dit betekend voornamelijk dat hij de rechterkant van zijn toetsenbord en de trackpad van zijn MacBook gebruikt om te navigeren. Daarnaast maakt Marijn gebruik van plaktoetsen, waarmee het mogelijk is om commando’s zoals cmd+v te kunnen gebruiken zonder daarvoor beiden toetsen tegelijk in te drukken. 
+
+Marijn is erg enthousiast en als echte nerd vindt hij het leuk om de edge cases van de prototypes op te zoeken (oftewel; hij maakt ze graag stuk). Marijn is daarnaast een metal fan en is niet dol op kleurtjes -- voor hem is het dark mode all the way!
