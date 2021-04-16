@@ -1,0 +1,22 @@
+# Gebruikerstest week 2
+Tijdens deze tweede test was het doel om het aangepaste prototype te testen en verbeteringen te achterhalen. 
+
+## Werkwijze
+Na afloop van de vorige test in week 1, werd duidelijk dat Marijn misschien helemaal geen datum prikker nodig heeft. Het eerste prototype kon dus eigenlijk de prullenbak in. Vervolgens ben ik aan de slag gegaan met het ontwikkelen van een nieuw prototype voor Marijn. Hierbij heb ik geprobeerd rekening te houden met een aantal defaults die hij zal gebruiken voor het inplannen van een reis en zijn persoonlijke voorkeuren. Tevens heb ik extra aandacht besteed aan het zo echt mogelijk maken van de applicatie, zodat Marijn het niet in een keer stuk kan maken :)
+
+## Digitaal prototype 
+Tijdens de vorige test gaf Marijn aan dat hij ALTIJD kiest voor dark-mode en houdt van takkeherrie. Ik heb dit gecombineerd met een donkere achtergrond en een font dat past bij heavy metal. Verder heb ik gekozen voor een default van Werk en Thuis zodat hij niet meer in een lijst van stations hoeft te zoeken naar degene die hij het meest gebruikt. De optie 'Zo snel mogelijk', plant een reis bij NS voor het komende uur (i.v.m. reisassistentie) en de optie 'Morgenochtend' plant de reis voor de volgende ochtend. Omdat Marijn bij de kennismaking aangaf natuurlijk ook wel eens naar andere stations te reizen, heb ik dit ook als optie toegevoegd. Ook kan hij een andere datum en tijd kiezen (voor de komende 7 dagen).
+
+<img width="70%" src="https://user-images.githubusercontent.com/60745347/115014227-53122f00-9eb2-11eb-84fd-b628519bd57c.png" />
+
+Bekijk het tweede prototype [hier](https://elastic-lewin-ef1d4c.netlify.app/test2)
+
+## Bevindingen test
+Helaas kon Marijn er deze test niet bij zijn (hij was het vergeten), maar gelukkig konden we wel met onze docent Vasilis testen. Vasilis gaf aan dat hij Marijn inmiddels al enige tijd goed kent en daardoor ongeveer wel weet wat Marijn doet en zou zeggen. Dit betekende echter wel dat we Marijn zelf dus geen vragen konden stellen en niet konden zien of het navigeren door de app voor hem goed te doen zou zijn. Onderstaande inzichten zijn dus op basis van de bevindingen van Vasilis. 
+
+- Maak het nóg minimalistischer > hoe minder opties hoe beter
+- Gebruik meer smart defaults. 99% van de tijd zal Marijn reizen tussen zijn huis en zijn werk.
+- Van Werk naar Huis plannen is altijd zo snel mogelijk
+- Van Huis naar Werk plannen is altijd een trein voor de volgende ochtend
+- Marijn vind het ook fijn om gebruik te maken van zijn pijltjestoetsen en de HJKL toetsen (bekend van de VIM editor)
+- De site ziet er al meer uit zoals Marijn het waarschijnlijk ook mooi zal vinden, wellicht dat je extra nonsens toe kan voegen. 
