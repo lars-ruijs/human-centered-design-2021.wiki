@@ -42,6 +42,12 @@ Voor beiden use cases hebben we gezamenlijk prototypes opgezet. Ik heb meegewerk
 ### Situatie 
 Marijn heeft een MacBook en werkt thuis met 3 beeldschermen. Zo kan hij alles open laten staan en hoeft hij niet veel te switchen tussen de vensters van applicaties. Marijn heeft zijn nek naar achter gebogen en zit redelijk dicht met zijn gezicht bij het scherm. Hij gebruikt zijn linkerhand om zijn MacBook te bedienen. Dit betekend grotendeels dat hij voornamelijk het rechtergedeelte van zijn toetsenbord gebruikt. Het gebruik van de ingebouwde trackpad heeft ook de voorkeur, maar het bewegen van de cursor duurt wat langer en het kost bijvoorbeeld meer moeite om grote afstanden met de cursor af te leggen. Door zijn motorische beperking heeft Marijn moeite met praten en (zeker ook door de video verbinding) is hij soms lastig te verstaan. 
 
+<br>
+
+![image](https://user-images.githubusercontent.com/60745347/116401436-8a29fe00-a82b-11eb-812f-c19495656ad5.png)
+
+<br>
+
 ### Bevindingen: algemeen
 - 44 jaar, 2 kinderen, woonachtig in Eindhoven
 - Developer bij een bedrijf in Amsterdam die metadata aan muziekstreamingsdiensten levert. 
