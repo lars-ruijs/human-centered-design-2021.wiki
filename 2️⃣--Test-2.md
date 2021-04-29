@@ -7,6 +7,14 @@ Tijdens de vorige test gaf Marijn aan dat hij ALTIJD kiest voor dark-mode en hou
 
 Omdat Marijn bij de kennismaking aangaf natuurlijk ook wel eens naar andere stations te reizen, heb ik dit ook als optie toegevoegd. Ook kan hij een andere datum en tijd kiezen (voor de komende 7 dagen).
 
+### Vragen aan Marijn
+- Wat vind je van de styling van het product?
+- Zijn de standaard datum/tijd opties handig in gebruik?
+- Doorloop je de app liever met de muis of via het toetsenbord?
+- Tot hoeveel dagen vooruit plan je een reis?
+
+Verder wil ik bij deze test vooral veel kijken naar hoe Marijn zijn handen gebruikt en hoe hij zijn muis over de pagina beweegt. Hoe makkelijk of moeilijk navigeert Marijn door de app om zijn doel te bereiken?
+
 ## Digitaal prototype 
 Tijdens de vorige test gaf Marijn aan dat hij ALTIJD kiest voor dark-mode en houdt van takkeherrie. Ik heb dit gecombineerd met een donkere achtergrond en een font dat past bij heavy metal. Verder heb ik gekozen voor een default van Werk en Thuis zodat hij niet meer in een lijst van stations hoeft te zoeken naar degene die hij het meest gebruikt. De optie 'Zo snel mogelijk', plant een reis bij NS voor het komende uur (i.v.m. reisassistentie) en de optie 'Morgenochtend' plant de reis voor de volgende ochtend. Omdat Marijn bij de kennismaking aangaf natuurlijk ook wel eens naar andere stations te reizen, heb ik dit ook als optie toegevoegd. Ook kan hij een andere datum en tijd kiezen (voor de komende 7 dagen).
 
