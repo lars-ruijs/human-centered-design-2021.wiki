@@ -75,4 +75,4 @@ Het was een erg leerzame eerste test om mee te maken. Het is indrukwekkend om te
 
 **Vervolgstappen**
 
-Voor de volgende test maak ik een nieuw prototype dat hopelijk beter aansluit op de wensen van Marijn
+Voor de volgende test maak ik een nieuw prototype dat hopelijk beter aansluit op de wensen van Marijn. Zo wil ik gaan kijken of ik een standaard datum picker wellicht gewoon kan weglaten en een andere manier van het invullen van een datum en tijdstip mogelijk kan maken. Bijvoorbeeld door het toevoegen van een aantal standaard opties die Marijn vaak nodig zal hebben. 
